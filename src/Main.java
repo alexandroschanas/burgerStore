@@ -3,7 +3,8 @@
 public class Main {
     public static void main(String[] args) {
 
-
+    mealOrder aMealOrder = new mealOrder("cheese","cola","large");
+    aMealOrder.totalMealCost();
 
     }
 }
