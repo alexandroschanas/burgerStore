@@ -3,8 +3,17 @@
 public class Main {
     public static void main(String[] args) {
 
-    mealOrder aMealOrder = new mealOrder("cheese","cola","large");
+    MealOrder aMealOrder = new MealOrder("cola","large");
+
     aMealOrder.totalMealCost();
+    aMealOrder.changeDrinkSize("small");
+    aMealOrder.addTopping("cheese");
+    aMealOrder.addTopping("ham");
+    aMealOrder.addTopping("fish");
+    aMealOrder.addTopping("fish");
+    aMealOrder.addTopping("fish");
+    aMealOrder.totalMealCost();
+    aMealOrder.getToppingsList();
 
     }
 }
